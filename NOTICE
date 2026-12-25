@@ -1,0 +1,15 @@
+zlphoto-ios
+Copyright 2020 Long Zhang <495181165@qq.com>
+Copyright 2026 找事
+
+找事 App 组件库：https://github.com/unthetc/zlphoto-ios
+
+This product includes software developed by Long Zhang as ZLPhotoBrowser
+(https://github.com/longitachi/ZLPhotoBrowser), licensed under the Apache License,
+Version 2.0. Original copyright headers in Sources/ are retained.
+
+找事 maintains this tree with local modifications. It is not the official
+upstream release.
+
+The Example trees vendor Kingfisher (MIT, Wei Wang) and SnapKit (MIT,
+SnapKit Team). Those copyrights remain with their authors.
