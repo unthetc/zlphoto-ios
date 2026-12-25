@@ -19,7 +19,7 @@ pod 'ZLPhotoBrowser', :git => 'https://github.com/unthetc/zlphoto-ios.git', :tag
 Swift Package Manager：
 
 ```swift
-.package(url: "https://github.com/unthetc/zlphoto-ios.git", from: "0.1.0")
+.package(url: "https://github.com/unthetc/zlphoto-ios.git", exact: "0.1.0")
 ```
 
 Pod 模块名仍为 `ZLPhotoBrowser`，现有 `import ZLPhotoBrowser` 不用改。
